@@ -1,0 +1,154 @@
+.explore-section {
+  background: #eaf4ff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.explore-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.range-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.range-item {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover Rise Effect */
+.range-item:hover {
+  transform: translateY(-10px);
+}
+
+/* Circle Hover Shadow + Scale */
+.range-item:hover .circle {
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transform: scale(1.08);
+}
+
+/* Image Zoom */
+.range-item:hover img {
+  transform: scale(1.12);
+  transition: transform 0.25s ease;
+}
+
+
+.circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;          /* Important: hide overflow */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.6);
+}
+
+.circle img {
+  max-width: 100%;          /* or width: auto */
+  max-height: 100%;         /* limits img height within circle */
+  object-fit: contain;
+}
+
+
+/* .circle.active {
+  border: 2px solid #bcdc00;
+} */
+
+.range-item {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;        /* controls spacing between circle & title */
+}
+
+.range-item p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+/* Tablet */
+@media (max-width: 992px) {
+  .range-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .range-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .circle {
+    width: 140px;
+    height: 140px;
+  }
+}
+.range-item {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover Rise Effect */
+.range-item:hover {
+  transform: translateY(-10px);
+}
+
+/* Circle border + shadow + scale on hover */
+.range-item:hover .circle {
+  border: 2px solid #bcdc00;   /* ← green border on hover */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transform: scale(1.08);
+}
+
+/* Image Zoom on hover */
+.range-item:hover img {
+  transform: scale(1.12);
+  transition: transform 0.25s ease;
+}
+
+.circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.6);
+  border: 2px solid transparent; /* default no border */
+}
+
+.circle img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.range-item p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}

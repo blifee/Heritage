@@ -1,0 +1,79 @@
+.tank-section {
+  padding: 60px 40px;
+  /* background: #fff; */
+}
+
+.tank-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.tank-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.tank-card {
+  position: relative;
+  height: 500px;
+  border-radius: 16px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+/* gradient overlay */
+.tank-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: linear-gradient(
+    to right,
+    rgba(255,255,255,0.85),
+    rgba(255,255,255,0.6),
+    rgba(255,255,255,0)
+  ); */
+}
+
+.tank-content {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+
+.tank-content h3 {
+  font-size: 36px;
+  color: #1e63ff;
+  margin-bottom: 16px;
+}
+
+.tank-content button {
+  background: #b7d600;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tank-content button:hover {
+  background: #a6c300;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .tank-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .tank-card {
+    height: 300px;
+  }
+
+  .tank-content h3 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,92 @@
+.details-page {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* LEFT SECTION */
+.left-section {
+  display: flex;
+  gap: 20px;
+}
+
+.thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.thumb {
+  width: 80px;
+  height: 100px;
+  object-fit: contain;
+  background: #f4f9ff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.main-image img {
+  width: 380px;
+  height: 480px;
+  object-fit: contain;
+  background: #eaf4ff;
+  border-radius: 8px;
+}
+
+/* RIGHT SECTION */
+.right-section {
+  flex: 1;
+}
+
+.right-section h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.price .old {
+  margin-left: 8px;
+  text-decoration: line-through;
+  color: gray;
+}
+
+.discount {
+  margin-left: 8px;
+  color: green;
+  font-weight: bold;
+}
+
+.out-stock {
+  color: red;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.in-stock {
+  color: green;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.offers-box {
+  border: 1px solid #4d8eff;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  background: #f4f8ff;
+}
+
+ul {
+  margin-top: 10px;
+  line-height: 1.7;
+}

@@ -1,0 +1,95 @@
+.finder {
+  position: relative;
+  background: linear-gradient(90deg, #d9e6f7, #cfdcf0);
+  padding: 40px 60px;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.35);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 900px;
+}
+
+.subtitle {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.step {
+  width: 36px;
+  height: 36px;
+  background: #4c8bf5;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-right: 20px;
+}
+
+.content h4 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.label {
+  font-size: 14px;
+  color: #444;
+  margin: 0;
+}
+
+.options {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.options button {
+  background: #eaf2ff;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.options button.active {
+  background: #fff;
+  border: 2px solid #1e6bff;
+}
+
+.cta {
+  background: #1e6bff;
+  color: #fff;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-img {
+  position: absolute;
+  right: 40px;
+  bottom: 0;
+  height: 320px;
+}

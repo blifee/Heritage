@@ -1,0 +1,35 @@
+.hero {
+  width: 100%;
+  height: 70vh;
+  background: url("https://images.unsplash.com/photo-1581579188871-45ea61f2af56")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-text {
+  margin-left: 60px;
+  color: white;
+  text-shadow: 0 0 10px #000;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  font-weight: 700;
+  width: 50%;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.hero-text button {
+  padding: 12px 28px;
+  font-size: 18px;
+  border: none;
+  background: #fff;
+  color: #222;
+  cursor: pointer;
+  border-radius: 5px;
+}

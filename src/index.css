@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700&display=swap");
+
+* {
+  font-family: "Exo 2", sans-serif;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* MAIN GRID */
+.cooling-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* LEFT COLUMN */
+.left-column {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 20px;
+}
+
+/* CARD COMMON */
+.card {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card.small {
+  height: 260px;
+}
+
+.card.large {
+  height: 540px;
+}
+
+/* OVERLAY */
+/*.overlay {
+  position: absolute;
+  inset: 0;
+   background: linear-gradient(
+    to right,
+    rgba(0, 86, 204, 0.9),
+    rgba(0, 86, 204, 0.4)
+  ); 
+  color: white;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 400px;
+}
+*/
+.overlay h2 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.overlay p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* BUTTON */
+.overlay button {
+  background: #b7d531;
+  color: #000;
+  border: none;
+  padding: 12px 22px;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+/* GST BADGE */
+.gst-badge {
+  background: #b7d531;
+  color: #0b3c7d;
+  width: fit-content;
+  padding: 15px 25px;
+  border-radius: 15px;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .cooling-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card.large {
+    height: 350px;
+  }
+}
